@@ -22,7 +22,7 @@ Welcome to the official wiki for the Cardiac Recorder Android application! This 
       <br>
       Roll: 1907119
       <br>
-      <a href="https://github.com/Elin_powS">GitHub Profile</a>
+      <a href="https://github.com/Elin-powS">GitHub Profile</a>
     </td>
   </tr>
 </table>
