@@ -61,7 +61,7 @@ The [Getting Started](link-to-getting-started) section provides detailed instruc
 
 ## Usage Video
 
-To see the Cardiac Recorder app in action and learn how to use its features, you can watch the [Usage Video](link-to-usage-video). This video provides a demonstration of the app's functionalities, giving you a better understanding of its usage and capabilities.
+To see the Cardiac Recorder app in action and learn how to use its features, you can watch the [Usage Video](https://www.youtube.com/watch?v=jVtRidY_228). This video provides a demonstration of the app's functionalities, giving you a better understanding of its usage and capabilities.
 
 ## Unit Testing
 
