@@ -92,7 +92,7 @@ To explore the detailed documentation of the Cardiac Recorder app's code, refer 
 
 ## License
 
-The Cardiac Recorder app is licensed under the MIT License. For more details, refer to the License section.
+The Cardiac Recorder app is licensed under the [MIT License](LICENSE.md). For more details, refer to the [License](LICENSE.md) section.
 
 ## Contact
 
