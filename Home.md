@@ -96,6 +96,6 @@ The Cardiac Recorder app is licensed under the [MIT License](LICENSE.md). For mo
 
 ## Contact
 
-If you have any questions, suggestions, or feedback regarding the Cardiac Recorder app or the wiki itself, please feel free to reach out to us at [email protected]. We would love to hear from you and assist you in any way we can.
+If you have any questions, suggestions, or feedback regarding the Cardiac Recorder app or the wiki itself, please feel free to reach out to us at [saugataroyarghya@gmail.com] or [sopnil493@gmail.com]. We would love to hear from you and assist you in any way we can.
 
 Thank you for using the Cardiac Recorder app, and we hope this wiki provides you with the information you need to make the most of your cardiovascular health monitoring journey!
