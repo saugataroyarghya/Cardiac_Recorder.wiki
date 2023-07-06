@@ -7,7 +7,7 @@ Welcome to the official wiki for the Cardiac Recorder Android application! This 
 <table>
   <tr>
     <td align="center">
-      <img src="https://avatars.githubusercontent.com/u/59742690?v=4" width="200" alt="Saugata Roy Arghya">
+      <img src="https://avatars.githubusercontent.com/u/59742690?v=4" width="300" alt="Saugata Roy Arghya">
       <br>
       <strong>Saugata Roy Arghya</strong>
       <br>
@@ -16,7 +16,7 @@ Welcome to the official wiki for the Cardiac Recorder Android application! This 
       <a href="https://github.com/saugataroyarghya">GitHub Profile</a>
     </td>
     <td align="center">
-      <img src="https://avatars.githubusercontent.com/u/90109758?v=4" width="200" alt="Aciful Islam Khan">
+      <img src="https://avatars.githubusercontent.com/u/90109758?v=4" width="300" alt="Aciful Islam Khan">
       <br>
       <strong>Aciful Islam Khan</strong>
       <br>
