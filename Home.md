@@ -69,7 +69,7 @@ To ensure the quality and reliability of the Cardiac Recorder app, we have condu
 
 ## UI Testing
 
-To validate the user interface and ensure a seamless user experience, we have performed thorough [UI Testing](link-to-ui-testing). This section provides insights into the UI testing strategy, tools used, and the test scenarios executed.
+To validate the user interface and ensure a seamless user experience, we have performed thorough [UI Testing](https://www.youtube.com/watch?v=IQdLP28QTsQ). This section provides insights into the UI testing strategy, tools used, and the test scenarios executed.
 
 ## FAQ
 
