@@ -88,7 +88,7 @@ Feel free to explore the FAQ section for more answers to common questions or con
 
 ## Javadoc
 
-To explore the detailed documentation of the Cardiac Recorder app's code, refer to the [Javadoc](link-to-javadoc) section. It provides comprehensive documentation generated from the source code, including class descriptions, method details, and more.
+To explore the detailed documentation of the Cardiac Recorder app's code, refer to the [Javadoc](https://github.com/saugataroyarghya/Cardiac_Recorder/tree/master/com/example/cardiac_recorder) section. It provides comprehensive documentation generated from the source code, including class descriptions, method details, and more.
 
 ## License
 
