@@ -11,4 +11,4 @@ If you encounter any issues while using the Cardiac Recorder app, refer to the f
 3. **Issue**: The app is not syncing with the cloud or displaying the cardiac history.
    - **Solution**: Ensure that you have a stable internet connection. If you are experiencing sync issues, try logging out and logging back into your account. If the problem continues, check the app's permissions and ensure that you have granted the necessary permissions for syncing and accessing the cloud.
 
-If your issue is not listed above or you need further assistance, please reach out to our support team at [your-email@example.com]. Provide detailed information about the problem, including any error messages or screenshots, to help us better understand and resolve the issue.
+If your issue is not listed above or you need further assistance, please reach out to our support team at [saugataroyarghya@gmail.com] or [sopnil593@gmail.com]. Provide detailed information about the problem, including any error messages or screenshots, to help us better understand and resolve the issue.
