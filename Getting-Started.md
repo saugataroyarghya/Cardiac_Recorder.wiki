@@ -46,7 +46,7 @@ Congratulations! The Cardiac Recorder app is now running on your Android device 
 
 ## Troubleshooting
 
-If you encounter any issues during the installation or usage of the Cardiac Recorder app, refer to the [Troubleshooting](link-to-troubleshooting) section of this wiki for assistance and solutions to common problems.
+If you encounter any issues during the installation or usage of the Cardiac Recorder app, refer to the [Troubleshooting](Troubleshooting) section of this wiki for assistance and solutions to common problems.
 
 Please note that the steps provided here are general guidelines, and the exact process may vary depending on your development environment and setup. Make sure to refer to the official Android Studio documentation for any specific issues or questions you may have.
 
