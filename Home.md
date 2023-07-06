@@ -53,11 +53,11 @@ To get an idea of the app's design and user interface, you can refer to the [Moc
 
 ## UML Diagram
 
-For an overview of the project's architecture and class relationships, you can explore the [UML Diagram](UML Diagram) section. It provides a visual representation of the classes and their interactions within the Cardiac Recorder app.
+For an overview of the project's architecture and class relationships, you can explore the [UML Diagram]() section. It provides a visual representation of the classes and their interactions within the Cardiac Recorder app.
 
 ## Getting Started
 
-The [Getting Started](Getting Started) section provides detailed instructions on how to install and set up the Cardiac Recorder app on your Android device or emulator. It includes step-by-step guidance, system requirements, and any necessary configurations to get you up and running quickly.
+The [Getting Started](https://github.com/saugataroyarghya/Cardiac_Recorder/wiki/Getting-Started) section provides detailed instructions on how to install and set up the Cardiac Recorder app on your Android device or emulator. It includes step-by-step guidance, system requirements, and any necessary configurations to get you up and running quickly.
 
 ## Usage Video
 
