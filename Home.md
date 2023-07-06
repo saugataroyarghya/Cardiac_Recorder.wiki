@@ -49,7 +49,7 @@ The Cardiac Recorder app is a simple, user-friendly Android application designed
 
 ## Mockups
 
-To get an idea of the app's design and user interface, you can refer to the [Mockups](link-to-mockups) section. It provides visual representations of the different screens and features of the Cardiac Recorder app.
+To get an idea of the app's design and user interface, you can refer to the [Mockups](Mockups) section. It provides visual representations of the different screens and features of the Cardiac Recorder app.
 
 ## UML Diagram
 
