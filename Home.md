@@ -53,7 +53,7 @@ To get an idea of the app's design and user interface, you can refer to the [Moc
 
 ## UML Diagram
 
-For an overview of the project's architecture and class relationships, you can explore the [UML Diagram](https://github.com/saugataroyarghya/Cardiac_Recorder/wiki#uml-diagram) section. It provides a visual representation of the classes and their interactions within the Cardiac Recorder app.
+For an overview of the project's architecture and class relationships, you can explore the [UML Diagram](https://github.com/saugataroyarghya/Cardiac_Recorder/wiki/UML-Diagram) section. It provides a visual representation of the classes and their interactions within the Cardiac Recorder app.
 
 ## Getting Started
 
